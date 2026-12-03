@@ -3,8 +3,8 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 
 const STATIC = process.env.STATIC === '1';
 const W = 900, H = 240;
-const tags = ['Eng. da Computação · PUC Goiás', 'Infraestrutura de TI', 'Suporte Técnico', 'Dev Web Full Stack'];
-const COLORS = ['#58a6ff', '#39d353', '#e3b341', '#bc8cff'];
+const tags = ['Eng. da Computação · PUC Goiás', 'Suporte & Infra', 'Desenvolvimento', 'Banco de Dados', 'IA & Automação'];
+const COLORS = ['#58a6ff', '#39d353', '#e3b341', '#ff7b72', '#bc8cff'];
 const charW = 7.4;
 let x = 0;
 const widths = tags.map(t => t.length * charW + 28);
@@ -12,7 +12,7 @@ const total = widths.reduce((a, b) => a + b, 0) + (tags.length - 1) * 10;
 x = (W - total) / 2;
 const pills = tags.map((t, i) => {
   const w = widths[i], px = x; x += w + 10;
-  return `<g class="in" style="animation-delay:${1.3 + i * 0.15}s"><rect x="${px}" y="170" width="${w}" height="28" rx="14" fill="${COLORS[i]}" fill-opacity=".12" stroke="${COLORS[i]}" stroke-opacity=".55"/><text x="${px + w / 2}" y="188.5" text-anchor="middle" class="tag" fill="${COLORS[i]}">${t}</text></g>`;
+  return `<g class="in" style="animation-delay:${1.3 + i * 0.15}s"><rect x="${px}" y="170" width="${w}" height="28" rx="14" fill="${COLORS[i]}" fill-opacity=".12" stroke="${COLORS[i]}" stroke-opacity=".55"/><text x="${px + w / 2}" y="188.5" text-anchor="middle" class="tag" fill="${COLORS[i]}">${t.replace(/&/g, "&amp;")}</text></g>`;
 }).join('');
 
 let grid = '';

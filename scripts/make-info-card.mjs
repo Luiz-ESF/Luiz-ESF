@@ -6,18 +6,18 @@ const W = 490, X = 22;
 const rows = [
   ['Nome', 'Luiz Eduardo S. Farias'],
   ['Formação', 'Eng. da Computação · PUC Goiás'],
-  ['Período', '8º período'],
-  ['Atuação', 'Infraestrutura de TI · Suporte'],
-  ['Foco', 'Desenvolvimento de Software'],
+  ['Período', '8º período · em andamento'],
+  ['Atuação', 'Analista de Suporte · LADFOOD'],
+  ['Na TI', 'desde 2023 · suporte, redes e dados'],
   null,
-  ['Back-end', 'Ruby on Rails · PHP/Laravel · Node.js'],
-  ['Front-end', 'Vue.js · JavaScript · TypeScript'],
-  ['Dados', 'MySQL · PostgreSQL · SQLite'],
-  ['IA', 'Integrações com Claude (Anthropic)'],
+  ['Back-end', 'Node.js · Python · PHP/Laravel · Rails'],
+  ['Front-end', 'React · Next.js · Vue.js · TypeScript'],
+  ['Dados', 'PostgreSQL · MySQL · SQLite'],
+  ['IA', 'LLMs (API Claude) · RAG · Prompt'],
   null,
+  ['Infra', 'Redes · MikroTik · Switches · Windows'],
   ['Destaque', 'atende-ai-triagem-inteligente'],
-  ['Estudos', 'Rails (2023) → Laravel+Vue → Vue 2'],
-  ['Buscando', 'Suporte · Dev · Full Stack · QA'],
+  ['Buscando', 'Estágio em TI'],
   ['LinkedIn', 'in/luiz-eduardo-santana-farias']
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
