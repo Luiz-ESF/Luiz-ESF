@@ -1,10 +1,5 @@
 <div align="center">
 
-<h3><code>luiz@github ~ $ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg" width="860" alt="Gráfico animado de contribuições" />
-
-<br><br>
-
 <h3><code>luiz@github ~ $ whoami</code></h3>
 <table>
   <tr>
@@ -47,6 +42,6 @@ Sou **Luiz Eduardo**, estudante de **Engenharia da Computação** (8º período)
 
 <br><br>
 
-<sub>Arte gerada por scripts próprios em <code>/scripts</code> e atualizada todo dia por GitHub Actions — sem serviços de terceiros.</sub>
+<sub>Arte gerada por scripts próprios em <code>/scripts</code> — sem serviços de terceiros.</sub>
 
 </div>

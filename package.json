@@ -3,8 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "contrib": "node scripts/fetch-contributions.mjs && node scripts/render-heatmap.mjs",
     "art": "node scripts/make-ascii-banner.mjs && node scripts/make-info-card.mjs",
-    "build": "npm run contrib && npm run art"
+    "build": "npm run art"
   }
 }
