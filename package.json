@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "art": "node scripts/make-ascii-banner.mjs && node scripts/make-info-card.mjs",
+    "art": "node scripts/make-header.mjs && node scripts/make-ascii-banner.mjs && node scripts/make-info-card.mjs",
     "build": "npm run art"
   }
 }

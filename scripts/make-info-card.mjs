@@ -5,7 +5,8 @@ const STATIC = process.env.STATIC === '1';
 const W = 490, X = 22;
 const rows = [
   ['Nome', 'Luiz Eduardo S. Farias'],
-  ['Formação', 'Eng. da Computação · 8º período'],
+  ['Formação', 'Eng. da Computação · PUC Goiás'],
+  ['Período', '8º período'],
   ['Atuação', 'Infraestrutura de TI · Suporte'],
   ['Foco', 'Desenvolvimento de Software'],
   null,
@@ -16,6 +17,7 @@ const rows = [
   null,
   ['Destaque', 'atende-ai-triagem-inteligente'],
   ['Estudos', 'Rails (2023) → Laravel+Vue → Vue 2'],
+  ['Buscando', 'Suporte · Dev · Full Stack · QA'],
   ['LinkedIn', 'in/luiz-eduardo-santana-farias']
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -45,5 +47,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <line x1="${X}" x2="${X + 92}" y1="63" y2="63" stroke="#30363d"/>
 ${lines}${bar}
 </svg>`;
-writeFileSync('info-card.svg', svg);
-console.log('OK: info-card.svg');
+writeFileSync('assets/info-card.svg', svg);
+console.log('OK: assets/info-card.svg');

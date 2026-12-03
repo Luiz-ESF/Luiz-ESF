@@ -15,7 +15,7 @@ const G = {
 const word = w => G[w[0]].map((_, r) => [...w].map(ch => G[ch][r]).join(''));
 const blocks = [{ rows: word('LUIZ'), color: '#39d353' }, { rows: word('ESF'), color: '#58a6ff' }];
 
-const W = 370, H = Number(process.env.BANNER_H || 349), CW = 9, CH = 16, X0 = 22;
+const W = 370, H = Number(process.env.BANNER_H || 387), CW = 9, CH = 16, X0 = 22;
 const t = 1.6; // espessura das linhas duplas
 function glyph(ch, x, y, color) {
   const s = `fill="${color}"`, sh = `fill="${color}" opacity=".45"`;
@@ -34,7 +34,7 @@ function glyph(ch, x, y, color) {
   }
 }
 
-let body = '', defs = '', row = 0, y = 70;
+let body = "", defs = "", row = 0, y = 88;
 for (const blk of blocks) {
   for (const line of blk.rows) {
     const w = [...line].length * CW + 4;
@@ -60,5 +60,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 ${body}
 <text x="${X0}" y="${H - 20}" fill="#7d8590" font-size="12" opacity="${STATIC ? 1 : 0}">// eng. da computação · dev web${STATIC ? '' : `<animate attributeName="opacity" from="0" to="1" begin="${end}s" dur=".5s" fill="freeze"/>`}</text>
 </svg>`;
-writeFileSync('ascii-banner.svg', svg);
-console.log('OK: ascii-banner.svg');
+writeFileSync('assets/ascii-banner.svg', svg);
+console.log('OK: assets/ascii-banner.svg');

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Luiz Eduardo S. Farias — Engenharia da Computação, Infraestrutura de TI, Suporte e Desenvolvimento Web">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#0f1b2d"/><stop offset="1" stop-color="#0b2a1c"/></linearGradient>
+  <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#39d353"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#39d353" stop-opacity=".35"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#58a6ff" stop-opacity=".3"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+  <clipPath id="card"><rect width="900" height="240" rx="14"/></clipPath>
+</defs>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .grid line{stroke:#30363d;stroke-opacity:.35;stroke-width:1}
+  .nm{font-size:40px;font-weight:800;letter-spacing:.5px}
+  .sub{font-size:14px;fill:#8b949e}
+  .tag{font-size:12px;font-weight:600}
+  .pr{font-size:13px;fill:#7d8590}
+  .in{opacity:0;animation:up .6s ease-out forwards}
+  @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+  .orb{animation:drift 9s ease-in-out infinite alternate}.orb2{animation:drift 11s ease-in-out infinite alternate-reverse}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(60px,-18px)}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="900" height="240" fill="url(#bg)"/>
+  <g class="grid"><line x1="0" y1="0" x2="0" y2="240"/><line x1="30" y1="0" x2="30" y2="240"/><line x1="60" y1="0" x2="60" y2="240"/><line x1="90" y1="0" x2="90" y2="240"/><line x1="120" y1="0" x2="120" y2="240"/><line x1="150" y1="0" x2="150" y2="240"/><line x1="180" y1="0" x2="180" y2="240"/><line x1="210" y1="0" x2="210" y2="240"/><line x1="240" y1="0" x2="240" y2="240"/><line x1="270" y1="0" x2="270" y2="240"/><line x1="300" y1="0" x2="300" y2="240"/><line x1="330" y1="0" x2="330" y2="240"/><line x1="360" y1="0" x2="360" y2="240"/><line x1="390" y1="0" x2="390" y2="240"/><line x1="420" y1="0" x2="420" y2="240"/><line x1="450" y1="0" x2="450" y2="240"/><line x1="480" y1="0" x2="480" y2="240"/><line x1="510" y1="0" x2="510" y2="240"/><line x1="540" y1="0" x2="540" y2="240"/><line x1="570" y1="0" x2="570" y2="240"/><line x1="600" y1="0" x2="600" y2="240"/><line x1="630" y1="0" x2="630" y2="240"/><line x1="660" y1="0" x2="660" y2="240"/><line x1="690" y1="0" x2="690" y2="240"/><line x1="720" y1="0" x2="720" y2="240"/><line x1="750" y1="0" x2="750" y2="240"/><line x1="780" y1="0" x2="780" y2="240"/><line x1="810" y1="0" x2="810" y2="240"/><line x1="840" y1="0" x2="840" y2="240"/><line x1="870" y1="0" x2="870" y2="240"/><line x1="900" y1="0" x2="900" y2="240"/><line x1="0" y1="0" x2="900" y2="0"/><line x1="0" y1="30" x2="900" y2="30"/><line x1="0" y1="60" x2="900" y2="60"/><line x1="0" y1="90" x2="900" y2="90"/><line x1="0" y1="120" x2="900" y2="120"/><line x1="0" y1="150" x2="900" y2="150"/><line x1="0" y1="180" x2="900" y2="180"/><line x1="0" y1="210" x2="900" y2="210"/><line x1="0" y1="240" x2="900" y2="240"/></g>
+  <circle class="orb" cx="140" cy="200" r="170" fill="url(#glow)"/>
+  <circle class="orb2" cx="780" cy="40" r="180" fill="url(#glow2)"/>
+  <text x="28" y="34" class="pr in" style="animation-delay:.1s">luiz@github:~$ <tspan fill="#e6edf3">./apresentacao.sh</tspan><tspan class="cur" fill="#39d353"> ▍</tspan></text>
+  <text x="450" y="108" text-anchor="middle" class="nm in" fill="url(#name)" style="animation-delay:.4s">Luiz Eduardo S. Farias</text>
+  <text x="450" y="140" text-anchor="middle" class="sub in" style="animation-delay:.8s">do servidor ao banco de dados, da API à interface</text>
+  <g class="in" style="animation-delay:1.3s"><rect x="71.89999999999998" y="170" width="250" height="28" rx="14" fill="#58a6ff" fill-opacity=".12" stroke="#58a6ff" stroke-opacity=".55"/><text x="196.89999999999998" y="188.5" text-anchor="middle" class="tag" fill="#58a6ff">Eng. da Computação · PUC Goiás</text></g><g class="in" style="animation-delay:1.45s"><rect x="331.9" y="170" width="176" height="28" rx="14" fill="#39d353" fill-opacity=".12" stroke="#39d353" stroke-opacity=".55"/><text x="419.9" y="188.5" text-anchor="middle" class="tag" fill="#39d353">Infraestrutura de TI</text></g><g class="in" style="animation-delay:1.6s"><rect x="517.9" y="170" width="139" height="28" rx="14" fill="#e3b341" fill-opacity=".12" stroke="#e3b341" stroke-opacity=".55"/><text x="587.4" y="188.5" text-anchor="middle" class="tag" fill="#e3b341">Suporte Técnico</text></g><g class="in" style="animation-delay:1.75s"><rect x="666.9" y="170" width="161.20000000000002" height="28" rx="14" fill="#bc8cff" fill-opacity=".12" stroke="#bc8cff" stroke-opacity=".55"/><text x="747.5" y="188.5" text-anchor="middle" class="tag" fill="#bc8cff">Dev Web Full Stack</text></g>
+</g>
+<rect x=".5" y=".5" width="899" height="239" rx="14" fill="none" stroke="#30363d"/>
+</svg>
